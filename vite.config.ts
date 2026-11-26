@@ -9,6 +9,8 @@ const __dirname = path.dirname(__filename);
 
 export default defineConfig(() => {
   return {
+    base: '/PERSONAL-OS/',
+
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
