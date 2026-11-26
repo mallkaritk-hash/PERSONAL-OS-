@@ -1,0 +1,6 @@
+{
+  "name": "LUMA — Personal Operating System",
+  "description": "See your life. Don't just track it. An emotionally intelligent personal operating system combining mood, identity habits, study, projects, and cosmic life memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
